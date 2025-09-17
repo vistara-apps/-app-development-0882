@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 210 40% 20%;
+    --card: 0 0% 100%;
+    --card-foreground: 210 40% 20%;
+    --primary: 220 85% 20%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 70%;
+    --secondary-foreground: 210 40% 20%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 210 40% 40%;
+    --accent: 208 93% 50%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 210 40% 96%;
+    --input: 210 40% 96%;
+    --ring: 208 93% 50%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 220 85% 6%;
+    --foreground: 210 40% 98%;
+    --card: 220 85% 10%;
+    --card-foreground: 210 40% 98%;
+    --primary: 220 85% 20%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 220 85% 15%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 220 85% 10%;
+    --muted-foreground: 220 85% 65%;
+    --accent: 208 93% 50%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 220 85% 15%;
+    --input: 220 85% 15%;
+    --ring: 208 93% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
